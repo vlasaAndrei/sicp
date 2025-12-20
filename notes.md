@@ -1,1 +1,1 @@
-Bookmark: 2.2.2 Hierarchical Structures
+Bookmark: 2.2 Hierarchical Data and the Closure Property

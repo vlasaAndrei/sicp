@@ -1,0 +1,7 @@
+{
+    "editor.formatOnSave": true,
+    "[racket]": {
+        "editor.formatOnSave": true,
+        "editor.defaultFormatter": "evzen-wybitul.magic-racket"
+    }
+}
