@@ -23,10 +23,12 @@
 ; Exercise 2.18
 
 (define (reverse lst)
-  (define (reverse-iter reversedLst reversedIndex)
-    (if (<= (length lst) reversedIndex)
-        reversedLst
-        (reverse-iter (list (list-ref lst (- (length lst) reversedIndex)) reversedLst) (+ 1 reversedIndex))))
-  (reverse-iter '() 1))
+  (define (reverse-iter output-list lst)
+    (if (null? lst)
+        output-list
+        (reverse-iter (cons (car lst) output-list) (cdr lst))))
+  (reverse-iter '() lst))
+
+
 
 (reverse (list 1 4 9 16 25))
