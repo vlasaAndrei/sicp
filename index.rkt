@@ -60,11 +60,20 @@
 
 ; Exercise 2.20
 
-(define (same-parity . w)
+(define (filter-list w condition)
+  (if (null? w)
+      '()
+      (if (condition (car w))
+          (cons (car w) (filter-list (cdr w) condition))
+          (filter-list (cdr w) condition))))
 
-  (
-   (if (even? car w)
-       w
-       w
-       )
-   ))
+(define (same-parity . w)
+  (if (even? (car w))
+      (filter-list w even?)
+      (filter-list w odd?)
+      ))
+
+
+(same-parity 1 2 3 4 5 6 7)
+
+(same-parity 2 3 4 5 6 7)
